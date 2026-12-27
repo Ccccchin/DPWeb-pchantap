@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two-Box Table</title>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      margin: 24px;
+      color: #111;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #888;
+      margin-bottom: 18px;
+    }
+
+    table.two-box-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    table.two-box-table td {
+      border: 1.5px solid #222;
+      height: 150px;
+      padding: 0 8px;
+      vertical-align: middle;
+      font-size: 18px;
+    }
+
+    .cell-left {
+      background-color: #c2c4;
+    }
+
+    .cell-right {
+      background-color: #f4ba;
+    }
+  </style>
+</head>
+<body>
+  <hr>
+  <table class="two-box-table">
+    <tr>
+      <td class="cell-left">Pink</td>
+      <td class="cell-right">Purple</td>
+    </tr>
+  </table>
+</body>
+</html>
