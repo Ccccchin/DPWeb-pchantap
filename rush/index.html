@@ -2,50 +2,141 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- EDIT: team name -->
-  <title>Team Name</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A visual field guide to eight art movements, from the Renaissance to Pop Art.">
+  <title>ART MOVEMENTS — A short history of looking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="topline"><span>AN OPEN FIELD GUIDE TO ART HISTORY</span><span>ISSUE Nº 01 <i>·</i> 1400—1970</span></div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Art Movements home">AM<span>®</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#movements">Movements</a><a href="#timeline">Timeline</a><a href="#artists">Artists</a><a href="#about">About</a>
+    </nav>
+    <button class="mode-toggle" id="modeToggle" type="button" aria-label="Toggle reading mode"><span class="mode-dot"></span><span>READING MODE</span></button>
+  </header>
 
-  <div class="container">
-    <div class="text-center py-5">
-      <!-- EDIT: team name -->
-      <h1>Team Name</h1>
-      <p>Click a card to see our resume.</p>
-    </div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-kicker"><span class="red-mark">✳</span> A FIELD GUIDE TO THE HISTORY OF ART <span class="hero-index">01 / 08</span></div>
+      <div class="hero-title-wrap">
+        <h1>ART<br><em>MOVEMENTS</em><span class="title-period">.</span></h1>
+        <p class="hero-intro">A journey through the ideas, images and people that changed the way we see the world.</p>
+      </div>
+      <div class="hero-artwork">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Monet_-_Impression,_Sunrise.jpg" alt="Impression, Sunrise by Claude Monet" class="hero-image">
+        <div class="hero-art-caption"><span>FIG. 01 — THE MOMENT THAT NAMED A MOVEMENT</span><span>CLAUDE MONET, <i>IMPRESSION, SUNRISE</i>, 1872</span></div>
+        <div class="hero-side-note">LOOK<br>CLOSER<br><span>↘</span></div>
+      </div>
+      <div class="hero-bottom"><p>Eight movements. Six centuries.<br>Countless ways of seeing.</p><a href="#movements" class="text-link">EXPLORE THE COLLECTION <span>↘</span></a><span class="hero-years">c. 1400 — c. 1970</span></div>
+    </section>
 
-    <div class="row justify-content-center">
-      <div class="col-md-5 mb-4">
-        <div class="card-person shadow-sm">
-          <img src="images/person1.jpg" alt="Person 1">
-          <!-- EDIT: name, job title, short text -->
-          <h3>Your Name</h3>
-          <p class="text-muted">Job Title</p>
-          <p>One short sentence about you.</p>
-          <a href="resume-chess.html" class="btn-custom btn-chess">View Resume</a>
+    <section class="intro-strip">
+      <span class="section-number">01 — THE COLLECTION</span>
+      <p>Art does not move in a straight line. It argues, borrows, breaks away and begins again. These are eight moments in that ongoing conversation.</p>
+      <span class="strip-aside">SCROLL TO WANDER ↓</span>
+    </section>
+
+    <section class="movements-section" id="movements">
+      <div class="section-heading">
+        <div><span class="eyebrow">THE COLLECTION / 1400—1970</span><h2>Eight ways<br><em>of seeing.</em></h2></div>
+        <p>From the measured worlds of the Renaissance to the everyday icons of Pop Art, explore the visual languages that shaped modern art.</p>
+      </div>
+      <div class="filter-bar">
+        <span class="filter-label">FILTER BY PERIOD</span>
+        <div class="filter-buttons" role="group" aria-label="Filter movements by period">
+          <button class="filter-btn active" data-filter="all">ALL <sup>08</sup></button>
+          <button class="filter-btn" data-filter="early">1400—1700 <sup>02</sup></button>
+          <button class="filter-btn" data-filter="modern">1800—1900 <sup>02</sup></button>
+          <button class="filter-btn" data-filter="modernist">1900—1970 <sup>04</sup></button>
         </div>
       </div>
-
-      <div class="col-md-5 mb-4">
-        <div class="card-person shadow-sm">
-          <img src="images/person2.jpg" alt="Person 2">
-          <!-- EDIT: name, job title, short text -->
-          <h3>Your Name</h3>
-          <p class="text-muted">Job Title</p>
-          <p>One short sentence about you.</p>
-          <a href="resume2.html" class="btn-custom btn-football">View Resume</a>
-        </div>
+      <div class="movement-list">
+        <article class="movement-row" id="renaissance" data-period="early">
+          <div class="movement-meta"><span>01</span><span>c. 1400—1600</span><span>ITALY & EUROPE</span></div>
+          <div class="movement-main"><h3>Renaissance</h3><p class="movement-deck">The rebirth of classical thought, proportion and the human figure.</p><div class="movement-details"><p>Artists looked back to ancient Greece and Rome while observing the natural world with new intensity. Linear perspective, anatomical study and balanced composition gave paintings a convincing sense of space and human presence.</p><div><b>LOOK FOR</b><ul><li>Linear perspective and measured space</li><li>Naturalistic anatomy and proportion</li><li>Classical subjects alongside Christian themes</li></ul><b>KEY ARTISTS</b><p>Leonardo da Vinci · Michelangelo · Raphael</p></div></div></div>
+          <figure class="movement-art"><img class="artwork-trigger" src="https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa.jpg" alt="Mona Lisa by Leonardo da Vinci" data-title="Mona Lisa" data-artist="Leonardo da Vinci" data-year="c. 1503–1519"><figcaption><span><i>Mona Lisa</i> — Leonardo da Vinci</span><span>c. 1503–1519 ↗</span></figcaption></figure>
+        </article>
+        <article class="movement-row" id="baroque" data-period="early">
+          <div class="movement-meta"><span>02</span><span>c. 1600—1750</span><span>EUROPE</span></div>
+          <div class="movement-main"><h3>Baroque</h3><p class="movement-deck">Drama, movement and light made visible.</p><div class="movement-details"><p>Baroque art favoured theatrical compositions and heightened emotion. Strong contrasts of light and shadow, diagonal movement and richly observed detail drew viewers into scenes that felt immediate and alive.</p><div><b>LOOK FOR</b><ul><li>Chiaroscuro and dramatic illumination</li><li>Dynamic diagonals and theatrical gestures</li><li>Emotional, often monumental scenes</li></ul><b>KEY ARTISTS</b><p>Caravaggio · Artemisia Gentileschi · Rembrandt</p></div></div></div>
+          <figure class="movement-art"><img class="artwork-trigger" src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Night_Watch.jpg" alt="The Night Watch by Rembrandt" data-title="The Night Watch" data-artist="Rembrandt van Rijn" data-year="1642"><figcaption><span><i>The Night Watch</i> — Rembrandt</span><span>1642 ↗</span></figcaption></figure>
+        </article>
+        <article class="movement-row" id="impressionism" data-period="modern">
+          <div class="movement-meta"><span>03</span><span>c. 1860—1890</span><span>FRANCE</span></div>
+          <div class="movement-main"><h3>Impressionism</h3><p class="movement-deck">Painting the passing moment, not the permanent ideal.</p><div class="movement-details"><p>Working outdoors and responding to modern city life, Impressionists captured changing light and atmosphere with loose, visible brushstrokes. Their subjects often included landscapes, leisure and ordinary contemporary life.</p><div><b>LOOK FOR</b><ul><li>Broken, visible brushwork</li><li>Bright colour and changing natural light</li><li>Everyday scenes and modern leisure</li></ul><b>KEY ARTISTS</b><p>Claude Monet · Berthe Morisot · Edgar Degas</p></div></div></div>
+          <figure class="movement-art"><img class="artwork-trigger" src="https://commons.wikimedia.org/wiki/Special:FilePath/Monet_-_Impression,_Sunrise.jpg" alt="Impression, Sunrise by Claude Monet" data-title="Impression, Sunrise" data-artist="Claude Monet" data-year="1872"><figcaption><span><i>Impression, Sunrise</i> — Claude Monet</span><span>1872 ↗</span></figcaption></figure>
+        </article>
+        <article class="movement-row" id="post-impressionism" data-period="modern">
+          <div class="movement-meta"><span>04</span><span>c. 1886—1905</span><span>EUROPE</span></div>
+          <div class="movement-main"><h3>Post-Impressionism</h3><p class="movement-deck">A personal language beyond the impression.</p><div class="movement-details"><p>Rather than a single style, Post-Impressionism describes artists who built on Impressionism but sought stronger structure, symbolism or expressive colour. Their individual approaches helped open the door to modernism.</p><div><b>LOOK FOR</b><ul><li>Expressive or non-naturalistic colour</li><li>Structured forms and deliberate composition</li><li>Symbolic subjects and personal vision</li></ul><b>KEY ARTISTS</b><p>Vincent van Gogh · Paul Cézanne · Paul Gauguin</p></div></div></div>
+          <figure class="movement-art"><img class="artwork-trigger" src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Starry_Night.jpg" alt="The Starry Night by Vincent van Gogh" data-title="The Starry Night" data-artist="Vincent van Gogh" data-year="1889"><figcaption><span><i>The Starry Night</i> — Vincent van Gogh</span><span>1889 ↗</span></figcaption></figure>
+        </article>
+        <article class="movement-row" id="cubism" data-period="modernist">
+          <div class="movement-meta"><span>05</span><span>c. 1907—1914</span><span>FRANCE</span></div>
+          <div class="movement-main"><h3>Cubism</h3><p class="movement-deck">Objects broken apart, then seen from many sides.</p><div class="movement-details"><p>Developed by Pablo Picasso and Georges Braque, Cubism challenged the idea that a painting should present one fixed viewpoint. Forms were fragmented into geometric planes and recombined on a shallow picture surface.</p><div><b>LOOK FOR</b><ul><li>Fragmented geometric forms</li><li>Multiple viewpoints at once</li><li>Muted palettes in early phases; collage later</li></ul><b>KEY ARTISTS</b><p>Pablo Picasso · Georges Braque · Juan Gris</p></div></div></div>
+          <figure class="movement-art"><img class="artwork-trigger" src="https://commons.wikimedia.org/wiki/Special:FilePath/Les_Demoiselles_d%27Avignon_%287925004644%29.jpg" alt="Les Demoiselles d'Avignon by Pablo Picasso" data-title="Les Demoiselles d’Avignon" data-artist="Pablo Picasso" data-year="1907"><figcaption><span><i>Les Demoiselles d’Avignon</i> — Picasso</span><span>1907 ↗</span></figcaption></figure>
+        </article>
+        <article class="movement-row" id="surrealism" data-period="modernist">
+          <div class="movement-meta"><span>06</span><span>c. 1924—1940s</span><span>EUROPE</span></div>
+          <div class="movement-main"><h3>Surrealism</h3><p class="movement-deck">The logic of dreams enters the waking world.</p><div class="movement-details"><p>Surrealists explored dreams, the unconscious and unexpected juxtapositions. Influenced by psychoanalysis, they used startling imagery and irrational combinations to unsettle ordinary assumptions about reality.</p><div><b>LOOK FOR</b><ul><li>Dreamlike or impossible scenes</li><li>Unexpected combinations of familiar objects</li><li>Precise technique used for strange subjects</li></ul><b>KEY ARTISTS</b><p>Salvador Dalí · René Magritte · Max Ernst</p></div></div></div>
+          <figure class="movement-art"><img class="artwork-trigger" src="https://commons.wikimedia.org/wiki/Special:FilePath/Dargenta_%26_Salvador_Dali_The_persistance_of_Memory.png" alt="The Persistence of Memory by Salvador Dalí" data-title="The Persistence of Memory" data-artist="Salvador Dalí" data-year="1931"><figcaption><span><i>The Persistence of Memory</i> — Dalí</span><span>1931 ↗</span></figcaption></figure>
+        </article>
+        <article class="movement-row" id="abstract-expressionism" data-period="modernist">
+          <div class="movement-meta"><span>07</span><span>c. 1940s—1960s</span><span>UNITED STATES</span></div>
+          <div class="movement-main"><h3>Abstract Expressionism</h3><p class="movement-deck">The act of painting becomes the subject.</p><div class="movement-details"><p>Emerging in New York after the Second World War, Abstract Expressionism brought scale, gesture and process to the foreground. Some artists used sweeping physical marks; others built fields of colour that invite slow looking.</p><div><b>LOOK FOR</b><ul><li>Large-scale abstraction</li><li>Gesture, drips and visible process</li><li>Emphasis on surface, colour and physical presence</li></ul><b>KEY ARTISTS</b><p>Jackson Pollock · Lee Krasner · Mark Rothko</p></div></div></div>
+          <figure class="movement-art"><img class="artwork-trigger" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pollock_Moma_Number_1A%2C_1948.png" alt="Autumn Rhythm (Number 30) by Jackson Pollock" data-title="Number 1A, 1948" data-artist="Jackson Pollock" data-year="1948"><figcaption><span><i>Number 1A, 1948</i> — Pollock</span><span>1950 ↗</span></figcaption></figure>
+        </article>
+        <article class="movement-row" id="pop-art" data-period="modernist">
+          <div class="movement-meta"><span>08</span><span>c. 1950s—1970s</span><span>UK & UNITED STATES</span></div>
+          <div class="movement-main"><h3>Pop Art</h3><p class="movement-deck">The image of everyday life becomes art.</p><div class="movement-details"><p>Pop artists drew from advertising, comics, packaging, celebrity culture and mass media. By borrowing commercial imagery and production techniques, they blurred the boundary between fine art and popular visual culture.</p><div><b>LOOK FOR</b><ul><li>Bold colour and graphic outlines</li><li>Repetition and mass-produced imagery</li><li>References to advertising and consumer culture</li></ul><b>KEY ARTISTS</b><p>Andy Warhol · Roy Lichtenstein · Richard Hamilton</p></div></div></div>
+          <figure class="movement-art"><img class="artwork-trigger" src="https://commons.wikimedia.org/wiki/Special:FilePath/Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg" alt="Campbell's Soup Cans by Andy Warhol" data-title="Campbell’s Soup Cans" data-artist="Andy Warhol" data-year="1962"><figcaption><span><i>Campbell’s Soup Cans</i> — Andy Warhol</span><span>1962 ↗</span></figcaption></figure>
+        </article>
       </div>
-    </div>
+      <p class="filter-empty" hidden>No movements in this period yet. Try another filter.</p>
+    </section>
+
+    <section class="timeline-section" id="timeline">
+      <div class="timeline-head"><span class="eyebrow">A QUICK WAY THROUGH TIME</span><h2>Art, in a<br><em>line of time.</em></h2><p>Eight landmarks, not a complete map. Movements overlap, travel and rarely end neatly.</p></div>
+      <div class="timeline">
+        <a href="#renaissance"><span class="timeline-date">c. 1400</span><span class="timeline-point"></span><span class="timeline-name">Renaissance</span></a>
+        <a href="#baroque"><span class="timeline-date">c. 1600</span><span class="timeline-point"></span><span class="timeline-name">Baroque</span></a>
+        <a href="#impressionism"><span class="timeline-date">c. 1860</span><span class="timeline-point"></span><span class="timeline-name">Impressionism</span></a>
+        <a href="#post-impressionism"><span class="timeline-date">c. 1886</span><span class="timeline-point"></span><span class="timeline-name">Post-Impressionism</span></a>
+        <a href="#cubism"><span class="timeline-date">c. 1907</span><span class="timeline-point"></span><span class="timeline-name">Cubism</span></a>
+        <a href="#surrealism"><span class="timeline-date">c. 1924</span><span class="timeline-point"></span><span class="timeline-name">Surrealism</span></a>
+        <a href="#abstract-expressionism"><span class="timeline-date">c. 1940s</span><span class="timeline-point"></span><span class="timeline-name">Abstract Expressionism</span></a>
+        <a href="#pop-art"><span class="timeline-date">c. 1950s</span><span class="timeline-point"></span><span class="timeline-name">Pop Art</span></a>
+      </div>
+    </section>
+
+    <section class="artists-section" id="artists">
+      <div class="artists-heading"><div><span class="eyebrow">A FEW NAMES TO REMEMBER</span><h2>The people<br><em>behind the picture.</em></h2></div><p>Movements are made of people: their experiments, arguments, friendships and stubborn ways of looking.</p></div>
+      <div class="artist-grid">
+        <article class="artist-item"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_-_presumed_self-portrait_-_WGA12798.jpg" alt="Portrait drawing attributed to Leonardo da Vinci"><div><span>1452—1519 / RENAISSANCE</span><h3>Leonardo da Vinci</h3><p>Painter, inventor and student of the natural world. His notebooks reveal a restless curiosity that crossed art, anatomy and engineering.</p></div></article>
+        <article class="artist-item"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg" alt="Self portrait of Rembrandt"><div><span>1606—1669 / BAROQUE</span><h3>Rembrandt</h3><p>A Dutch master of portraiture and light, known for psychologically vivid faces and an unusually searching series of self-portraits.</p></div></article>
+        <article class="artist-item"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_1899_Nadar.jpg" alt="Portrait of Claude Monet"><div><span>1840—1926 / IMPRESSIONISM</span><h3>Claude Monet</h3><p>Relentlessly attentive to changing light, Monet returned to the same subjects across different hours, seasons and weather.</p></div></article>
+        <article class="artist-item"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg" alt="Self portrait of Vincent van Gogh"><div><span>1853—1890 / POST-IMPRESSIONISM</span><h3>Vincent van Gogh</h3><p>His expressive colour and energetic brushwork transformed everyday subjects into intensely personal images.</p></div></article>
+        <article class="artist-item"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pablo_Picasso,_1908.jpg" alt="Portrait of Pablo Picasso"><div><span>1881—1973 / CUBISM</span><h3>Pablo Picasso</h3><p>A restless innovator who helped develop Cubism and repeatedly reinvented his approach to form, space and representation.</p></div></article>
+        <article class="artist-item"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Salvador_Dal%C3%AD_1939.jpg" alt="Portrait of Salvador Dalí"><div><span>1904—1989 / SURREALISM</span><h3>Salvador Dalí</h3><p>Known for meticulously painted dreamscapes, Dalí brought startling precision to impossible and psychologically charged scenes.</p></div></article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <span class="eyebrow">A NOTE FROM THE EDITOR</span><div class="about-content"><h2>Looking is<br><em>a way of learning.</em></h2><div><p>ART MOVEMENTS is a small, independent field guide for curious eyes. It is here to make art history feel less like a list of dates and more like a conversation across centuries.</p><p>This is an introduction, not the last word. Artists rarely fit inside one label, and the histories of art are wider and more connected than any short guide can show.</p><span class="signature">KEEP LOOKING. — AM</span></div></div>
+    </section>
+  </main>
+  <footer><a class="wordmark" href="#home">AM<span>®</span></a><span>AN OPEN FIELD GUIDE TO ART HISTORY</span><a href="#home">BACK TO TOP ↑</a><span>© 2026 / MADE FOR THE CURIOUS</span></footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Artwork detail">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close artwork view">×</button>
+    <div class="lightbox-inner"><img id="lightboxImage" src="" alt=""><div class="lightbox-caption"><span class="eyebrow">ARTWORK / DETAIL</span><h2 id="lightboxTitle"></h2><p id="lightboxMeta"></p></div></div>
   </div>
-
-  <footer>
-    <!-- EDIT: team name -->
-    <p>&copy; 2026 Team Name</p>
-  </footer>
-
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
