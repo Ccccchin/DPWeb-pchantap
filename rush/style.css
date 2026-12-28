@@ -943,3 +943,192 @@ body.dark-mode .theme-button:hover {
         right: 20px;
     }
 }
+
+/* =========================
+   TYPOGRAPHY REFINEMENT
+========================= */
+
+/* Navigation */
+.logo {
+    font-size: 14px;
+}
+
+.nav-links a {
+    font-size: 13px;
+}
+
+.theme-button {
+    font-size: 12px;
+}
+
+/* Hero */
+.small-label {
+    font-size: 12px;
+    letter-spacing: 1.8px;
+}
+
+.hero-description {
+    font-size: 21px;
+}
+
+.image-caption {
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+/* Quote */
+.quote-section blockquote {
+    font-size: clamp(26px, 3.2vw, 40px);
+}
+
+/* Section Labels */
+.section-number {
+    font-size: 12px;
+    letter-spacing: 1.3px;
+}
+
+/* Timeline */
+.timeline-year {
+    font-size: 12px;
+}
+
+.timeline-name {
+    font-size: 15px;
+}
+
+/* Movement Heading */
+.movement-date {
+    font-size: 12px;
+}
+
+.movement-description {
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Movement Details */
+.movement-details h4 {
+    font-size: 11px;
+    letter-spacing: 0.6px;
+}
+
+.movement-details p {
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* Filter */
+.filter-area > span {
+    font-size: 12px;
+}
+
+.filter-btn {
+    font-size: 12px;
+}
+
+/* Artwork Caption */
+.artwork-caption {
+    font-size: 11px;
+}
+
+/* About */
+.about-section p {
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* Footer */
+.footer-left {
+    font-size: 14px;
+}
+
+.footer-right {
+    font-size: 11px;
+}
+
+/* =========================
+   MOBILE TYPOGRAPHY
+========================= */
+
+@media (max-width: 600px) {
+
+    .logo {
+        font-size: 12px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .theme-button {
+        font-size: 10px;
+    }
+
+    .small-label {
+        font-size: 10px;
+    }
+
+    .hero-description {
+        font-size: 19px;
+    }
+
+    .image-caption {
+        font-size: 9px;
+    }
+
+    .quote-section blockquote {
+        font-size: 25px;
+    }
+
+    .section-number {
+        font-size: 11px;
+    }
+
+    .timeline-year {
+        font-size: 11px;
+    }
+
+    .timeline-name {
+        font-size: 14px;
+    }
+
+    .movement-date {
+        font-size: 11px;
+    }
+
+    .movement-description {
+        font-size: 14px;
+    }
+
+    .movement-details h4 {
+        font-size: 9px;
+    }
+
+    .movement-details p {
+        font-size: 12px;
+    }
+
+    .filter-area > span {
+        font-size: 11px;
+    }
+
+    .filter-btn {
+        font-size: 10px;
+    }
+
+    .artwork-caption {
+        font-size: 9px;
+    }
+
+    .about-section p {
+        font-size: 14px;
+    }
+
+    .footer-left {
+        font-size: 12px;
+    }
+
+    .footer-right {
+        font-size: 9px;
+    }
+}
