@@ -1,6 +1,6 @@
-
 $(document).ready(function () {
 
+    // Movement Filter
     $(".filter-btn").click(function () {
 
         let filter = $(this).attr("data-filter");
@@ -13,9 +13,9 @@ $(document).ready(function () {
             let period = $(this).attr("data-period");
 
             if (filter === "all" || filter === period) {
-                $(this).show();
+                $(this).stop(true, true).fadeIn(300);
             } else {
-                $(this).hide();
+                $(this).stop(true, true).fadeOut(300);
             }
 
         });
@@ -23,7 +23,12 @@ $(document).ready(function () {
     });
 
 
-    $(".artwork-image").click(function () {
+    // Artwork Lightbox
+    $(".artwork-image").css("cursor", "pointer");
+
+    $(".artwork-image").on("click", function (event) {
+
+        event.preventDefault();
 
         let imageSrc = $(this).attr("src");
         let imageAlt = $(this).attr("alt");
@@ -38,52 +43,48 @@ $(document).ready(function () {
         $("#lightbox-artist").text(artist);
         $("#lightbox-year").text(year);
 
-        $("#lightbox").addClass("show");
+        $("#lightbox").addClass("active");
 
     });
 
 
-    $("#close-lightbox").click(function () {
-        $("#lightbox").removeClass("show");
+    // Close Lightbox
+    $("#close-lightbox").on("click", function (event) {
+
+        event.stopPropagation();
+        $("#lightbox").removeClass("active");
+
     });
 
 
-    $("#lightbox").click(function (event) {
+    // Close when clicking outside
+    $("#lightbox").on("click", function (event) {
 
         if (event.target === this) {
-            $("#lightbox").removeClass("show");
+            $("#lightbox").removeClass("active");
         }
 
     });
 
 
-    $(document).keydown(function (event) {
+    // Prevent closing when clicking artwork
+    $(".lightbox-content").on("click", function (event) {
+        event.stopPropagation();
+    });
+
+
+    // Close with Escape
+    $(document).on("keydown", function (event) {
 
         if (event.key === "Escape") {
-            $("#lightbox").removeClass("show");
+            $("#lightbox").removeClass("active");
         }
 
     });
 
 
-    $(".timeline-item").click(function (event) {
-
-        let target = $(this).attr("href");
-
-        if ($(target).length > 0) {
-
-            event.preventDefault();
-
-            $("html, body").animate({
-                scrollTop: $(target).offset().top - 20
-            }, 700);
-
-        }
-
-    });
-
-
-    $("#theme-toggle").click(function () {
+    // Dark Mode
+    $("#theme-toggle").on("click", function () {
 
         $("body").toggleClass("dark-mode");
 
@@ -96,6 +97,7 @@ $(document).ready(function () {
     });
 
 
+    // Artwork Hover Effect
     $(".artwork-image").hover(
 
         function () {
