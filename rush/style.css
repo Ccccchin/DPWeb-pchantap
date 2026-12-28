@@ -27,7 +27,7 @@ button {
 
 .site-header {
     width: 100%;
-    padding: 20px 7%;
+    padding: 18px 7%;
     border-bottom: 1px solid #d8d2c8;
 }
 
@@ -39,21 +39,22 @@ button {
 
 .logo {
     font-family: Georgia, serif;
-    font-size: 25px;
+    font-size: 24px;
     font-weight: bold;
 }
 
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: 25px;
     list-style: none;
 }
 
 .nav-links a {
-    font-size: 13px;
+    font-size: 12px;
     text-transform: uppercase;
     letter-spacing: 1px;
+    transition: color 0.2s;
 }
 
 .nav-links a:hover {
@@ -61,63 +62,37 @@ button {
 }
 
 #theme-toggle {
-    border: 1px solid #252525;
-    background: none;
-    padding: 8px 14px;
+    border: 1px solid #bcb4a9;
+    background: transparent;
+    padding: 7px 13px;
     font-size: 12px;
 }
 
-.timeline-section {
-    padding: 55px 7%;
-    border-bottom: 1px solid #d8d2c8;
-}
-
-.timeline-title {
-    font-family: Georgia, serif;
-    font-size: 28px;
-    margin-bottom: 30px;
-}
-
-.timeline {
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-    position: relative;
-}
-
-.timeline-item {
-    flex: 1;
-    padding-top: 20px;
-    border-top: 2px solid #b7a99a;
-    font-size: 13px;
-    color: #625c55;
-    transition: 0.2s;
-}
-
-.timeline-item:hover {
-    color: #a54b3f;
+#theme-toggle:hover {
+    background-color: #a54b3f;
     border-color: #a54b3f;
+    color: white;
 }
 
 .hero {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
-    gap: 50px;
-    padding: 90px 10%;
+    gap: 55px;
+    padding: 75px 9%;
 }
 
 .hero-content h1 {
     font-family: Georgia, serif;
-    font-size: 65px;
+    font-size: 60px;
     line-height: 1.1;
-    margin-bottom: 25px;
+    margin-bottom: 20px;
 }
 
 .hero-content p {
-    max-width: 450px;
+    max-width: 430px;
     color: #69635c;
-    font-size: 16px;
+    font-size: 15px;
 }
 
 .hero-image {
@@ -126,21 +101,23 @@ button {
 
 .hero-image img {
     width: 100%;
-    height: 420px;
+    height: 400px;
     object-fit: cover;
 }
 
 .quote-section {
     background-color: #a54b3f;
     color: #fffaf2;
-    padding: 65px 12%;
+    padding: 45px 12%;
     text-align: center;
 }
 
 .quote-section p {
     font-family: Georgia, serif;
-    font-size: 27px;
+    font-size: 23px;
     line-height: 1.5;
+    max-width: 850px;
+    margin: auto;
 }
 
 .movements-section {
@@ -265,6 +242,38 @@ button {
     color: #625c55;
 }
 
+.timeline-section {
+    padding: 55px 7%;
+    border-bottom: 1px solid #d8d2c8;
+}
+
+.timeline-title {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.timeline {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    position: relative;
+}
+
+.timeline-item {
+    flex: 1;
+    padding-top: 20px;
+    border-top: 2px solid #b7a99a;
+    font-size: 13px;
+    color: #625c55;
+    transition: 0.2s;
+}
+
+.timeline-item:hover {
+    color: #a54b3f;
+    border-color: #a54b3f;
+}
+
 .lightbox {
     display: none;
     position: fixed;
@@ -316,11 +325,12 @@ button {
 }
 
 .site-footer {
-    padding: 30px 7%;
+    padding: 25px 7%;
     text-align: center;
     border-top: 1px solid #d8d2c8;
     color: #777067;
     font-size: 12px;
+    background-color: #eee9df;
 }
 
 .dark-mode {
@@ -371,6 +381,14 @@ button {
     background-color: #71372f;
 }
 
+.dark-mode .timeline-section {
+    background-color: #302e2a;
+}
+
+.dark-mode .site-footer {
+    background-color: #302e2a;
+}
+
 @media (max-width: 900px) {
     .hero {
         gap: 30px;
@@ -406,6 +424,28 @@ button {
         justify-content: center;
     }
 
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 45px 7%;
+        gap: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .quote-section {
+        padding: 35px 8%;
+    }
+
+    .quote-section p {
+        font-size: 20px;
+    }
+
     .timeline-section {
         padding: 40px 7%;
     }
@@ -419,27 +459,6 @@ button {
         padding: 5px 0 5px 15px;
         border-top: none;
         border-left: 2px solid #b7a99a;
-    }
-
-    .hero {
-        grid-template-columns: 1fr;
-        padding: 55px 7%;
-    }
-
-    .hero-content h1 {
-        font-size: 43px;
-    }
-
-    .hero-image img {
-        height: 280px;
-    }
-
-    .quote-section {
-        padding: 45px 8%;
-    }
-
-    .quote-section p {
-        font-size: 21px;
     }
 
     .movements-section {
@@ -474,5 +493,9 @@ button {
 
     .about-section h2 {
         font-size: 34px;
+    }
+
+    .site-footer {
+        padding: 22px 5%;
     }
 }
