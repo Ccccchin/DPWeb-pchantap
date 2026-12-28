@@ -1,57 +1,111 @@
-$(function () {
-  // Filter movement rows by their historical period.
-  $(".filter-btn").on("click", function () {
-    const selected = $(this).data("filter");
-    $(".filter-btn").removeClass("active");
-    $(this).addClass("active");
-    let visibleCount = 0;
-    $(".movement-row").each(function () {
-      const matches = selected === "all" || $(this).data("period") === selected;
-      $(this).stop(true, true).toggle(matches);
-      if (matches) visibleCount++;
+
+$(document).ready(function () {
+
+    $(".filter-btn").click(function () {
+
+        let filter = $(this).attr("data-filter");
+
+        $(".filter-btn").removeClass("active");
+        $(this).addClass("active");
+
+        $(".movement").each(function () {
+
+            let period = $(this).attr("data-period");
+
+            if (filter === "all" || filter === period) {
+                $(this).show();
+            } else {
+                $(this).hide();
+            }
+
+        });
+
     });
-    $(".filter-empty").prop("hidden", visibleCount !== 0);
-  });
 
-  // Artwork lightbox: copy the clicked image and its catalogue details.
-  $(".artwork-trigger").on("click", function () {
-    const $image = $(this);
-    $("#lightboxImage").attr({ src: $image.attr("src"), alt: $image.attr("alt") });
-    $("#lightboxTitle").text($image.data("title"));
-    $("#lightboxMeta").text($image.data("artist") + " · " + $image.data("year"));
-    $("#lightbox").addClass("open").attr("aria-hidden", "false");
-    $("body").css("overflow", "hidden");
-    $("#lightboxClose").trigger("focus");
-  });
 
-  function closeLightbox() {
-    $("#lightbox").removeClass("open").attr("aria-hidden", "true");
-    $("#lightboxImage").attr("src", "");
-    $("body").css("overflow", "");
-  }
-  $("#lightboxClose").on("click", closeLightbox);
-  $("#lightbox").on("click", function (event) {
-    if (event.target === this) closeLightbox();
-  });
-  $(document).on("keydown", function (event) {
-    if (event.key === "Escape" && $("#lightbox").hasClass("open")) closeLightbox();
-  });
+    $(".artwork-image").click(function () {
 
-  // Timeline anchors use smooth scrolling and keep the URL hash in sync.
-  $(".timeline a").on("click", function (event) {
-    const target = $(this).attr("href");
-    if ($(target).length) {
-      event.preventDefault();
-      $("html, body").animate({ scrollTop: $(target).offset().top - 86 }, 550);
-      history.replaceState(null, "", target);
-    }
-  });
+        let imageSrc = $(this).attr("src");
+        let imageAlt = $(this).attr("alt");
+        let title = $(this).attr("data-title");
+        let artist = $(this).attr("data-artist");
+        let year = $(this).attr("data-year");
 
-  // Optional reading mode. This changes only the page's CSS theme.
-  $("#modeToggle").on("click", function () {
-    $("body").toggleClass("dark-mode");
-    const enabled = $("body").hasClass("dark-mode");
-    $(this).attr("aria-pressed", enabled ? "true" : "false");
-    $(this).find("span:last-child").text(enabled ? "LIGHT MODE" : "READING MODE");
-  });
+        $("#lightbox-image").attr("src", imageSrc);
+        $("#lightbox-image").attr("alt", imageAlt);
+
+        $("#lightbox-title").text(title);
+        $("#lightbox-artist").text(artist);
+        $("#lightbox-year").text(year);
+
+        $("#lightbox").addClass("show");
+
+    });
+
+
+    $("#close-lightbox").click(function () {
+        $("#lightbox").removeClass("show");
+    });
+
+
+    $("#lightbox").click(function (event) {
+
+        if (event.target === this) {
+            $("#lightbox").removeClass("show");
+        }
+
+    });
+
+
+    $(document).keydown(function (event) {
+
+        if (event.key === "Escape") {
+            $("#lightbox").removeClass("show");
+        }
+
+    });
+
+
+    $(".timeline-item").click(function (event) {
+
+        let target = $(this).attr("href");
+
+        if ($(target).length > 0) {
+
+            event.preventDefault();
+
+            $("html, body").animate({
+                scrollTop: $(target).offset().top - 20
+            }, 700);
+
+        }
+
+    });
+
+
+    $("#theme-toggle").click(function () {
+
+        $("body").toggleClass("dark-mode");
+
+        if ($("body").hasClass("dark-mode")) {
+            $(this).text("Light Mode");
+        } else {
+            $(this).text("Dark Mode");
+        }
+
+    });
+
+
+    $(".artwork-image").hover(
+
+        function () {
+            $(this).css("opacity", "0.85");
+        },
+
+        function () {
+            $(this).css("opacity", "1");
+        }
+
+    );
+
 });
