@@ -765,7 +765,9 @@ body.dark-mode .theme-button:hover {
 @media (max-width: 600px) {
 
     header {
-        position: relative;
+        position: sticky;
+        top: 0;
+        z-index: 100;;
     }
 
     .navbar {
