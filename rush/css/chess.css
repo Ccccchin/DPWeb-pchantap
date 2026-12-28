@@ -1,0 +1,157 @@
+.theme-chess {
+  --bg: #fbf8f1;
+  --surface: #ffffff;
+  --text: #2a2636;
+  --muted: #5a5468;
+  --border: #e8e1f0;
+  --primary: #5e4b8b;
+  --primary-soft: #eee8f8;
+  --accent: #c7b6e6;
+  --on-primary: #ffffff;
+  --nav-bg: rgba(251, 248, 241, 0.92);
+
+  --checker: rgba(94, 75, 139, 0.08);
+  --checker-size: 18px;
+
+  --shadow: 0 10px 30px rgba(70, 50, 110, 0.08),
+            0 2px 6px rgba(70, 50, 110, 0.04);
+}
+
+.theme-chess .hero-card::before,
+.theme-chess .site-footer::before,
+.theme-chess.person-card::before {
+  background-image: repeating-conic-gradient(
+    var(--checker) 0 25%,
+    transparent 0 50%
+  );
+  background-size: var(--checker-size) var(--checker-size);
+}
+
+.theme-chess .site-nav {
+  border-bottom: 2px solid var(--primary-soft);
+}
+
+.theme-chess .nav-brand::before {
+  content: "\265A\FE0E  ";
+  content: "\265A\FE0E  " / "";
+  color: var(--primary);
+}
+
+.theme-chess .hero-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: calc(var(--checker-size) * 1);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.theme-chess .hero-card::after {
+  content: "\265E\FE0E";
+  content: "\265E\FE0E" / "";
+  position: absolute;
+  right: -0.5rem;
+  bottom: -2.5rem;
+  z-index: 0;
+  font-size: 11rem;
+  line-height: 1;
+  color: var(--primary);
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+.theme-chess .profile-photo {
+  border-color: var(--primary-soft);
+  outline: 2px dashed var(--accent);
+  outline-offset: 6px;
+}
+
+.theme-chess .section-title::before {
+  content: "\265E\FE0E";
+  content: "\265E\FE0E" / "";
+  display: inline-grid;
+  place-items: center;
+  width: 1.6em;
+  height: 1.6em;
+  border-radius: 0.4em;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-size: 0.8em;
+  line-height: 1;
+}
+
+.theme-chess #about .section-title::before {
+  content: "\265A\FE0E";
+  content: "\265A\FE0E" / "";
+}
+
+.theme-chess #experience .section-title::before {
+  content: "\265E\FE0E";
+  content: "\265E\FE0E" / "";
+}
+
+.theme-chess #experience .section-title--small::before {
+  content: "\265D\FE0E";
+  content: "\265D\FE0E" / "";
+}
+
+.theme-chess #contact .section-title::before {
+  content: "\265C\FE0E";
+  content: "\265C\FE0E" / "";
+}
+
+.theme-chess .timeline-item::before {
+  border-radius: 3px;
+  transform: rotate(45deg);
+}
+
+.theme-chess .timeline::before {
+  background: repeating-linear-gradient(
+    to bottom,
+    var(--accent) 0 8px,
+    transparent 8px 14px
+  );
+  opacity: 0.6;
+}
+
+.theme-chess .tag {
+  border-color: #ddd2ef;
+}
+
+.theme-chess .contact-item:hover .contact-icon {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.theme-chess .site-footer {
+  position: relative;
+}
+
+.theme-chess .site-footer::before {
+  content: "";
+  display: block;
+  height: var(--checker-size);
+  margin-bottom: 1.5rem;
+  opacity: 0.8;
+}
+
+.theme-chess.person-card {
+  border-color: #e2d8f1;
+}
+
+.theme-chess.person-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--checker-size);
+  pointer-events: none;
+}
+
+.theme-chess .card-badge::before {
+  content: "\265E\FE0E";
+  content: "\265E\FE0E" / "";
+}

@@ -1,0 +1,182 @@
+.theme-football {
+  --bg: #f9f8f0;
+  --surface: #ffffff;
+  --text: #22302a;
+  --muted: #51605a;
+  --border: #dcece3;
+  --primary: #2d6a53;
+  --primary-soft: #e3f4eb;
+  --accent: #a6dbc2;
+  --on-primary: #ffffff;
+  --nav-bg: rgba(249, 248, 240, 0.92);
+
+  --ball: var(--primary);
+  --pitch-line: rgba(45, 106, 83, 0.11);
+  --stripe: rgba(110, 190, 150, 0.14);
+  --stripe-size: 18px;
+
+  --shadow: 0 10px 30px rgba(30, 80, 60, 0.08),
+            0 2px 6px rgba(30, 80, 60, 0.04);
+}
+
+.theme-football .nav-brand::before,
+.theme-football .section-title::before,
+.theme-football .timeline-item::before,
+.theme-football .card-badge::before,
+.theme-football .hero-card::after {
+  background-color: var(--surface);
+  background-image:
+    radial-gradient(circle at 50% 50%, var(--ball) 0.17em, transparent 0.18em),
+    radial-gradient(circle at 50% 2%,  var(--ball) 0.16em, transparent 0.17em),
+    radial-gradient(circle at 96% 35%, var(--ball) 0.16em, transparent 0.17em),
+    radial-gradient(circle at 78% 89%, var(--ball) 0.16em, transparent 0.17em),
+    radial-gradient(circle at 22% 89%, var(--ball) 0.16em, transparent 0.17em),
+    radial-gradient(circle at 4% 35%,  var(--ball) 0.16em, transparent 0.17em);
+  border: 0.08em solid var(--ball);
+  border-radius: 50%;
+}
+
+.theme-football .site-footer::before,
+.theme-football.person-card::before {
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--stripe) 0 var(--stripe-size),
+    transparent var(--stripe-size) calc(var(--stripe-size) * 2)
+  );
+}
+
+.theme-football .site-nav {
+  border-bottom: 2px solid var(--primary-soft);
+}
+
+.theme-football .nav-brand::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-right: 0.5em;
+  font-size: 0.95em;
+  vertical-align: -0.12em;
+}
+
+.theme-football .hero-card {
+  --halfway-dir: to bottom;
+}
+
+@media (min-width: 768px) {
+  .theme-football .hero-card {
+    --halfway-dir: to right;
+  }
+}
+
+.theme-football .hero-card::before {
+  content: "";
+  position: absolute;
+  inset: 0.75rem;
+  z-index: 0;
+  border: 2px solid var(--pitch-line);
+  border-radius: calc(var(--radius) - 0.5rem);
+  background-image:
+    linear-gradient(var(--halfway-dir),
+      transparent calc(50% - 1px),
+      var(--pitch-line) calc(50% - 1px) calc(50% + 1px),
+      transparent calc(50% + 1px)),
+    radial-gradient(circle at 50% 50%,
+      transparent 4.5rem,
+      var(--pitch-line) 4.5rem calc(4.5rem + 2px),
+      transparent calc(4.5rem + 2px)),
+    radial-gradient(circle at 50% 50%,
+      var(--pitch-line) 4px,
+      transparent 5px),
+    radial-gradient(circle at 0 0,
+      transparent 1.25rem, var(--pitch-line) 1.25rem calc(1.25rem + 2px), transparent calc(1.25rem + 2px)),
+    radial-gradient(circle at 100% 0,
+      transparent 1.25rem, var(--pitch-line) 1.25rem calc(1.25rem + 2px), transparent calc(1.25rem + 2px)),
+    radial-gradient(circle at 0 100%,
+      transparent 1.25rem, var(--pitch-line) 1.25rem calc(1.25rem + 2px), transparent calc(1.25rem + 2px)),
+    radial-gradient(circle at 100% 100%,
+      transparent 1.25rem, var(--pitch-line) 1.25rem calc(1.25rem + 2px), transparent calc(1.25rem + 2px));
+  pointer-events: none;
+}
+
+.theme-football .hero-card::after {
+  content: "";
+  position: absolute;
+  right: -2.5rem;
+  bottom: -3rem;
+  z-index: 0;
+  width: 1em;
+  height: 1em;
+  font-size: 11rem;
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+.theme-football .profile-photo {
+  border-color: var(--primary-soft);
+  outline: 2px solid var(--accent);
+  outline-offset: 6px;
+}
+
+.theme-football .section-title::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 1em;
+  height: 1em;
+  margin-left: 0.2em;
+  margin-right: 0.15em;
+  font-size: 0.85em;
+  box-shadow: 0 0 0 0.22em var(--primary-soft);
+}
+
+.theme-football .timeline::before {
+  background: var(--accent);
+  opacity: 0.7;
+}
+
+.theme-football .timeline-item::before {
+  font-size: 14px;
+  width: 1em;
+  height: 1em;
+}
+
+.theme-football .tag {
+  border-color: #cfe8db;
+}
+
+.theme-football .contact-item:hover .contact-icon {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.theme-football .site-footer {
+  position: relative;
+}
+
+.theme-football .site-footer::before {
+  content: "";
+  display: block;
+  height: var(--stripe-size);
+  margin-bottom: 1.5rem;
+}
+
+.theme-football.person-card {
+  border-color: #d2eadd;
+}
+
+.theme-football.person-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--stripe-size);
+  pointer-events: none;
+}
+
+.theme-football .card-badge::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+}
